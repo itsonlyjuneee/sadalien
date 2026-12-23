@@ -5,7 +5,7 @@ Website changes vs the artifact: local three.js (docs/lib), site leaderboard ada
 import os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, DOCS = os.path.join(ROOT, 'src'), os.path.join(ROOT, 'docs')
-order = ['p1.html','p2.js','p2b.js','p3.js','p3b.js','p3m.js','p3w.js','p3c.js','p4.js','p5.js','p5b.js','p6.js','p6b.js','p14.js','p9.js','p9x.js','p9w.js','p10.js','p15.js','p16.js','p11.js','p11b.js','p12.js','p12n.js','p17.js','p18.js','p19.js','p20.js','p21.js','p22.js','p23.js','p24.js','p13.js']
+order = ['p1.html','p2.js','p2b.js','p3.js','p3b.js','p3m.js','p3w.js','p3c.js','p4.js','p5.js','p5b.js','p6.js','p6b.js','p14.js','p9.js','p9x.js','p9w.js','p10.js','p15.js','p16.js','p11.js','p11b.js','p12.js','p12n.js','p17.js','p18.js','p19.js','p20.js','p21.js','p22.js','p23.js','p24.js','p25.js','p26.js','p13.js']
 src = ''.join(open(os.path.join(SRC, f)).read() for f in order)
 os.makedirs(os.path.join(ROOT, 'build'), exist_ok=True)
 open(os.path.join(ROOT, 'build', 'sadalien.html'), 'w').write(src)

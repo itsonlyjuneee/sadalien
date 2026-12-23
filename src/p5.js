@@ -28,7 +28,7 @@ function buildWorld(D){
   let ld=null,lmT=null;if(!D.pocket){lmT=b.id==='verdant'||b.id==='home'?'windmill':pick(r,['arch','monolith','statue','stairs']);ld=findLand(x=>far(x,10)&&w.islands.every(o=>dist(o.dir,x)>7),.6);T.flat(ld,2.6,4.6)}
   if(camp){const hi=w.islands.slice().sort((a,b2)=>b2.base-a.base)[0];cdirs.push(hi?{isl:hi}:{dir:findLand(x=>far(x,8),.6)});const c2=findLand(x=>far(x,9)&&w.islands.every(o=>dist(o.dir,x)>5),.6);T.flat(c2,1,2);cdirs.push({dir:c2});zones.push(c2)}
   // terrain
-  const det=Math.round(clamp(R*1.6,20,44)*(isMobile?.85:1));
+  const det=Math.round(clamp(R*1.75,22,48)*(isMobile?.95:1));
   const tm=new G.Mesh(terrainGeo(T,det,C,r),new G.MeshStandardMaterial({vertexColors:true,flatShading:false,roughness:.88}));tm.receiveShadow=true;w.group.add(tm);w.terr=tm;
   const sm=new G.MeshStandardMaterial({color:C.sea,transparent:!b.lava,opacity:b.lava?1:.82,roughness:.08,metalness:.1,flatShading:false,emissive:C.sea,emissiveIntensity:b.seaGlow||0});
   sm.onBeforeCompile=s=>{s.uniforms.uT=w.seaT;s.vertexShader='uniform float uT;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvec3 nd=normalize(position);float wv=sin(position.x*.9+uT*1.3)+sin(position.y*1.1-uT*1.1)+sin(position.z*.8+uT*.9);transformed+=nd*wv*.07;')};

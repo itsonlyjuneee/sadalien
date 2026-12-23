@@ -6,6 +6,9 @@ Help Pip, a tiny sad alien, rebuild his ship across worlds inside worlds. Free b
 
 Built by Jorge — Auryon Labs, Milwaukee, WI.
 
+## v10
+HDR light, living water, grass and ground detail, real sky and space, reflections, phone shadows with automatic quality (`src/p25.js`); flips, light ribbons, smash chains and photo mode (`src/p26.js`).
+
 ## Layout
 - `src/` game source parts (joined in order by the build)
 - `docs/` the live website (GitHub Pages serves this folder)
